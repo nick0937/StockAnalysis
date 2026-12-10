@@ -1,9 +1,9 @@
 {
- "quote_time": "2026-12-09 11:41",
- "gen_time": "2026-12-09 11:40",
+ "quote_time": "2026-12-10 10:19",
+ "gen_time": "2026-12-10 10:18",
  "phase": "盤中",
- "base_date": "2026-12-08",
- "alerts": 14,
+ "base_date": "2026-12-09",
+ "alerts": 16,
  "source": "玩股網",
  "lag_min": 0,
  "delayed": false
